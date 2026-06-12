@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario de Contacto</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <main class="contenedor">
+        <section class="tarjeta">
+            <h1>Formulario de Contacto</h1>
+            <p class="descripcion">
+                Completa los datos para enviarnos tu mensaje.
+            </p>
+
+            <form id="formularioContacto" novalidate>
+                
+                <div class="grupo-campo">
+                    <label for="nombre">Nombre</label>
+                    <input 
+                        type="text" 
+                        id="nombre" 
+                        name="nombre" 
+                        placeholder="Ingresa tu nombre"
+                    >
+                    <span class="error" id="errorNombre"></span>
+                </div>
+
+                <div class="grupo-campo">
+                    <label for="correo">Correo electrónico</label>
+                    <input 
+                        type="text" 
+                        id="correo" 
+                        name="correo" 
+                        placeholder="ejemplo@correo.com"
+                    >
+                    <span class="error" id="errorCorreo"></span>
+                </div>
+
+                <div class="grupo-campo">
+                    <label for="mensaje">Mensaje</label>
+                    <textarea 
+                        id="mensaje" 
+                        name="mensaje" 
+                        rows="5" 
+                        placeholder="Escribe tu mensaje"
+                    ></textarea>
+                    <span class="error" id="errorMensaje"></span>
+                </div>
+
+                <button type="submit">Enviar mensaje</button>
+
+                <p id="mensajeConfirmacion" class="confirmacion"></p>
+            </form>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
